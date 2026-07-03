@@ -223,7 +223,7 @@ function renderProjects(data, statusMeta) {
             p.demoUrl
           )}" class="project-btn project-btn-primary" aria-label="Live demo of ${esc(
             p.title
-          )}">${ICONS.external} Live Demo</a>`
+          )}" target="_blank">${ICONS.external} Live Demo</a>`
         );
       if (p.downloadUrl) {
         const downloadLabel = p.downloadButtonName || 'Download';
