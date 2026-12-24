@@ -1,1 +1,6 @@
 .getaibd/
+.env
+/storage/logs/*
+/storage/sessions/*
+/storage/cache/*
+!/storage/**/.gitkeep
